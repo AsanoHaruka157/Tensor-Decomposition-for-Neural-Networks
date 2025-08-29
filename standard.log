@@ -1,0 +1,684 @@
+没有可用的CUDA设备
+pid: 17888
+****************************** THIS IS TEST ROUND 0 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-14 18:58:20
+Initial loss: 0.37573041194211076
+Epoch 0 | time: 0.07196307182312012s | Loss: 0.37573041194211076
+Epoch 1000 | time: 46.915794372558594s | Loss: 0.0036422818469865072
+
+--- Profiler Analysis ---
+No events were recorded by the profiler.
+-------------------------
+
+Training took: 76.77645111083984s | Train used 1653 epochs | Final Residual=0.000999984267197691
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-14 18:59:39
+Initial loss: 0.000999984267197691
+Epoch 0 | time: 0.3781571388244629s | Loss: 0.000999984267197691
+Epoch 100 | time: 201.8681104183197s | Loss: 0.0004130578660280417
+Epoch 200 | time: 550.7419540882111s | Loss: 0.00024769389832322625
+Epoch 300 | time: 893.3315432071686s | Loss: 0.00024056156986702396
+Epoch 400 | time: 1195.6267099380493s | Loss: 0.00024162673198138465
+Epoch 500 | time: 1570.2348129749298s | Loss: 0.00024230114340917423
+Epoch 600 | time: 1943.849945783615s | Loss: 0.00024028234379899375
+Epoch 700 | time: 2449.7970263957977s | Loss: 0.00024074876056956438
+Epoch 800 | time: 2772.1858475208282s | Loss: 0.00024175438184069652
+Epoch 900 | time: 3059.72438955307s | Loss: 0.00023966493276868112
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 893.4018        | 0.0000         
+## 1. compute loss                                                          | 500        | 11.9169         | 0.0000         
+## 2. compute grad                                                          | 500        | 15.6326         | 0.0000         
+-------------------------
+
+Training took: 3643.8702642917633s | Train used 999 epochs | Final Residual=0.0002410622888412952
+==================== Adam, Omega ====================
+Start time: 2025-08-14 20:00:23
+Initial loss: 0.021778633305626762
+Epoch 0 | time: 0.14754533767700195s | Loss: 0.021778633305626762
+Epoch 1000 | time: 51.89340567588806s | Loss: 0.008862832010962704
+Epoch 2000 | time: 106.73965263366699s | Loss: 0.005742752955771252
+Epoch 3000 | time: 158.0965723991394s | Loss: 0.004758814547563344
+Epoch 4000 | time: 209.74546670913696s | Loss: 0.004459468415944766
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute loss                                                          | 25         | 22.4539         | 0.0000         
+## 2. compute grad                                                          | 25         | 29.5860         | 0.0000         
+## 3. param update                                                          | 25         | 2.6486          | 0.0000         
+-------------------------
+
+Training took: 266.6097376346588s | Train used 4999 epochs | Final Residual:0.004181249311595321 | Final H0 Error:4.539739605360958e-06 | Final H1 Error:8.233529112505293e-05
+==================== LBFGS, Omega ====================
+Start time: 2025-08-14 20:04:50
+Initial loss: 0.003976879548980269
+Epoch 0 | time: 0.4997406005859375s | Loss: 0.003976879548980269
+Epoch 100 | time: 205.4257562160492s | Loss: 0.0031172366248853655
+Early stopping (LBFGS, Omega): improvement < 0.0001 for 101 consecutive epochs
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 1364.0917       | 0.0000         
+## 1. compute loss                                                          | 500        | 18.3670         | 0.0000         
+## 2. compute grad                                                          | 500        | 23.7555         | 0.0000         
+-------------------------
+
+Training took: 736.7224879264832s | Train used 102 epochs | Final Residual:0.0031101397828659848 | Final H0 Error:4.5518666691363466e-06 | Final H1 Error:8.227947436864033e-05
+****************************** THIS IS TEST ROUND 1 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-14 20:17:07
+Initial loss: 0.38706326294362947
+Epoch 0 | time: 0.13200044631958008s | Loss: 0.38706326294362947
+Epoch 1000 | time: 39.56150555610657s | Loss: 0.003353600352512055
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 22         | 14.5918         | 0.0000         
+## 2. compute grad                                                          | 21         | 19.8551         | 0.0000         
+## 3. param update                                                          | 21         | 1.2665          | 0.0000         
+-------------------------
+
+Training took: 75.45430994033813s | Train used 1596 epochs | Final Residual=0.0009824013033011064
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-14 20:18:22
+Initial loss: 0.0009824013033011064
+Epoch 0 | time: 0.4790010452270508s | Loss: 0.0009824013033011064
+Epoch 100 | time: 221.80979323387146s | Loss: 0.0004577192456323939
+Epoch 200 | time: 643.6227653026581s | Loss: 0.0004022291724823305
+Epoch 300 | time: 1112.5423192977905s | Loss: 0.00040204424680670545
+Epoch 400 | time: 1579.0759637355804s | Loss: 0.0004023921885236363
+Epoch 500 | time: 2068.6520159244537s | Loss: 0.00040224531807968886
+Epoch 600 | time: 2532.987874507904s | Loss: 0.0004020634394950526
+Epoch 700 | time: 2999.2409117221832s | Loss: 0.000402633077017134
+Epoch 800 | time: 3472.223044395447s | Loss: 0.0004029418587206103
+Epoch 900 | time: 3941.9830164909363s | Loss: 0.0004015314663224404
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 1513.2529       | 0.0000         
+## 1. compute loss                                                          | 500        | 19.2083         | 0.0000         
+## 2. compute grad                                                          | 500        | 27.3647         | 0.0000         
+-------------------------
+
+Training took: 5072.019911527634s | Train used 999 epochs | Final Residual=0.00040231395613184157
+==================== Adam, Omega ====================
+Start time: 2025-08-14 21:42:54
+Initial loss: 0.03733723020443545
+Epoch 0 | time: 0.18456697463989258s | Loss: 0.03733723020443545
+Epoch 1000 | time: 55.41294288635254s | Loss: 0.014917814145700068
+Epoch 2000 | time: 109.51409220695496s | Loss: 0.009980502671697223
+Epoch 3000 | time: 163.11324620246887s | Loss: 0.008550645704184663
+Epoch 4000 | time: 217.1443953514099s | Loss: 0.007547119365721442
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute loss                                                          | 25         | 25.8387         | 0.0000         
+## 2. compute grad                                                          | 25         | 33.6659         | 0.0000         
+## 3. param update                                                          | 25         | 3.0445          | 0.0000         
+-------------------------
+
+Training took: 277.60519194602966s | Train used 4999 epochs | Final Residual:0.007149608791077727 | Final H0 Error:7.380764747708012e-06 | Final H1 Error:0.00014464630108760457
+==================== LBFGS, Omega ====================
+Start time: 2025-08-14 21:47:32
+Initial loss: 0.007222059571612245
+Epoch 0 | time: 0.505009651184082s | Loss: 0.007222059571612245
+Epoch 100 | time: 324.1948642730713s | Loss: 0.005517816934738271
+Early stopping (LBFGS, Omega): improvement < 0.0001 for 101 consecutive epochs
+没有可用的CUDA设备
+pid: 20624
+****************************** THIS IS TEST ROUND 0 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-15 08:57:10
+Initial loss: 0.37573041194211076
+Epoch 0 | time: 0.06537842750549316s | Loss: 0.37573041194211076
+Epoch 1000 | time: 35.847768783569336s | Loss: 0.0036422818469865072
+
+--- Profiler Analysis ---
+No events were recorded by the profiler.
+-------------------------
+
+Training took: 57.257707595825195s | Train used 1653 epochs | Final Residual=0.000999984267197691
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-15 08:58:09
+Initial loss: 0.000999984267197691
+Epoch 0 | time: 0.3339955806732178s | Loss: 0.000999984267197691
+Epoch 100 | time: 176.77960109710693s | Loss: 0.0004130578660280417
+Epoch 200 | time: 425.63231658935547s | Loss: 0.00024769389832322625
+Epoch 300 | time: 692.6615417003632s | Loss: 0.00024056156986702396
+Epoch 400 | time: 977.7874486446381s | Loss: 0.00024162673198138465
+Epoch 500 | time: 1260.9737005233765s | Loss: 0.00024230114340917423
+Epoch 600 | time: 1580.9769899845123s | Loss: 0.00024028234379899375
+Epoch 700 | time: 1928.8832230567932s | Loss: 0.00024074876056956438
+Epoch 800 | time: 2285.9177956581116s | Loss: 0.00024175438184069652
+Epoch 900 | time: 2633.8270559310913s | Loss: 0.00023966493276868112
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 1091.3584       | 0.0000         
+## 1. compute loss                                                          | 500        | 14.5684         | 0.0000         
+## 2. compute grad                                                          | 500        | 19.2075         | 0.0000         
+-------------------------
+
+Training took: 3332.473315000534s | Train used 999 epochs | Final Residual=0.0002410622888412952
+==================== Adam, Omega ====================
+Start time: 2025-08-15 09:53:41
+Initial loss: 0.021778633305626762
+Epoch 0 | time: 0.16899991035461426s | Loss: 0.021778633305626762
+Epoch 1000 | time: 52.648462533950806s | Loss: 0.008862832010962704
+Epoch 2000 | time: 104.57918095588684s | Loss: 0.005742752955771252
+Epoch 3000 | time: 156.83143782615662s | Loss: 0.004758814547563344
+Epoch 4000 | time: 209.63365745544434s | Loss: 0.004459468415944766
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute loss                                                          | 25         | 23.0324         | 0.0000         
+## 2. compute grad                                                          | 25         | 29.8772         | 0.0000         
+## 3. param update                                                          | 25         | 2.7359          | 0.0000         
+-------------------------
+
+Training took: 267.98885107040405s | Train used 4999 epochs | Final Residual:0.004181249311595321 | Final H0 Error:4.539739605360958e-06 | Final H1 Error:8.233529112505293e-05
+==================== LBFGS, Omega ====================
+Start time: 2025-08-15 09:58:09
+Initial loss: 0.003976879548980269
+Epoch 0 | time: 0.5124104022979736s | Loss: 0.003976879548980269
+Epoch 100 | time: 201.23846673965454s | Loss: 0.0031172366248853655
+Early stopping (LBFGS, Omega): improvement < 0.0001 for 101 consecutive epochs
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 1418.7924       | 0.0000         
+## 1. compute loss                                                          | 500        | 19.0900         | 0.0000         
+## 2. compute grad                                                          | 500        | 24.8378         | 0.0000         
+-------------------------
+
+Training took: 741.311493396759s | Train used 102 epochs | Final Residual:0.0031101397828659848 | Final H0 Error:4.5518666691363466e-06 | Final H1 Error:8.227947436864033e-05
+****************************** THIS IS TEST ROUND 1 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-15 10:10:31
+Initial loss: 0.38706326294362947
+Epoch 0 | time: 0.12500548362731934s | Loss: 0.38706326294362947
+Epoch 1000 | time: 40.686585903167725s | Loss: 0.003353600352512055
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 22         | 13.0072         | 0.0000         
+## 2. compute grad                                                          | 21         | 17.9525         | 0.0000         
+## 3. param update                                                          | 21         | 1.1390          | 0.0000         
+-------------------------
+
+Training took: 71.78852462768555s | Train used 1596 epochs | Final Residual=0.0009824013033011064
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-15 10:11:43
+Initial loss: 0.0009824013033011064
+Epoch 0 | time: 0.475658655166626s | Loss: 0.0009824013033011064
+Epoch 100 | time: 228.36763072013855s | Loss: 0.0004577192456323939
+Epoch 200 | time: 658.4713206291199s | Loss: 0.0004022291724823305
+Epoch 300 | time: 1114.6005821228027s | Loss: 0.00040204424680670545
+Epoch 400 | time: 1603.1178443431854s | Loss: 0.0004023921885236363
+Epoch 500 | time: 2102.998956680298s | Loss: 0.00040224531807968886
+Epoch 600 | time: 2594.656304836273s | Loss: 0.0004020634394950526
+Epoch 700 | time: 3089.0144288539886s | Loss: 0.000402633077017134
+Epoch 800 | time: 3594.7123894691467s | Loss: 0.0004029418587206103
+Epoch 900 | time: 4087.0202553272247s | Loss: 0.0004015314663224404
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 1434.7825       | 0.0000         
+## 1. compute loss                                                          | 500        | 18.0361         | 0.0000         
+## 2. compute grad                                                          | 500        | 25.7826         | 0.0000         
+-------------------------
+
+Training took: 5249.191672325134s | Train used 999 epochs | Final Residual=0.00040231395613184157
+==================== Adam, Omega ====================
+Start time: 2025-08-15 11:39:12
+Initial loss: 0.03733723020443545
+Epoch 0 | time: 0.19699978828430176s | Loss: 0.03733723020443545
+Epoch 1000 | time: 57.89021587371826s | Loss: 0.014917814145700068
+Epoch 2000 | time: 114.11163330078125s | Loss: 0.009980502671697223
+Epoch 3000 | time: 169.84025144577026s | Loss: 0.008550645704184663
+Epoch 4000 | time: 225.75495219230652s | Loss: 0.007547119365721442
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute loss                                                          | 25         | 24.2295         | 0.0000         
+## 2. compute grad                                                          | 25         | 32.7209         | 0.0000         
+## 3. param update                                                          | 25         | 3.0660          | 0.0000         
+-------------------------
+
+Training took: 288.4980547428131s | Train used 4999 epochs | Final Residual:0.007149608791077727 | Final H0 Error:7.380764747708012e-06 | Final H1 Error:0.00014464630108760457
+==================== LBFGS, Omega ====================
+Start time: 2025-08-15 11:44:01
+Initial loss: 0.007222059571612245
+Epoch 0 | time: 0.5566039085388184s | Loss: 0.007222059571612245
+Epoch 100 | time: 363.0591275691986s | Loss: 0.005517816934738271
+Early stopping (LBFGS, Omega): improvement < 0.0001 for 101 consecutive epochs
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 2390.2227       | 0.0000         
+## 1. compute loss                                                          | 500        | 32.0654         | 0.0000         
+## 2. compute grad                                                          | 500        | 41.3276         | 0.0000         
+-------------------------
+
+Training took: 1214.9870562553406s | Train used 104 epochs | Final Residual:0.005507007180587078 | Final H0 Error:7.350775494529806e-06 | Final H1 Error:0.00014447495419379766
+****************************** THIS IS TEST ROUND 2 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-15 12:04:16
+Initial loss: 0.32716972762128055
+Epoch 0 | time: 0.14878129959106445s | Loss: 0.32716972762128055
+Epoch 1000 | time: 55.33320641517639s | Loss: 0.00218633841625591
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 20         | 19.3641         | 0.0000         
+## 2. compute grad                                                          | 19         | 27.8014         | 0.0000         
+## 3. param update                                                          | 19         | 1.6541          | 0.0000         
+-------------------------
+
+Training took: 75.41867756843567s | Train used 1294 epochs | Final Residual=0.000987305197172826
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-15 12:05:32
+Initial loss: 0.000987305197172826
+Epoch 0 | time: 0.4027414321899414s | Loss: 0.000987305197172826
+Epoch 100 | time: 499.69676780700684s | Loss: 0.0004151454565760174
+Early stopping (LBFGS, Partial Omega): improvement < 0.0001 for 101 consecutive epochs
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 1682.7575       | 0.0000         
+## 1. compute loss                                                          | 500        | 21.3447         | 0.0000         
+## 2. compute grad                                                          | 500        | 30.2505         | 0.0000         
+-------------------------
+
+Training took: 1353.3502933979034s | Train used 102 epochs | Final Residual=0.00041146256691854794
+==================== Adam, Omega ====================
+Start time: 2025-08-15 12:28:06
+Initial loss: 0.03881029654817497
+Epoch 0 | time: 0.18043231964111328s | Loss: 0.03881029654817497
+Epoch 1000 | time: 57.460872650146484s | Loss: 0.016483696438967597
+Epoch 2000 | time: 112.5659294128418s | Loss: 0.00972808827503239
+Epoch 3000 | time: 169.68251371383667s | Loss: 0.008096289533287369
+Epoch 4000 | time: 225.40855765342712s | Loss: 0.008709002522663855
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute loss                                                          | 25         | 23.6729         | 0.0000         
+## 2. compute grad                                                          | 25         | 31.5067         | 0.0000         
+## 3. param update                                                          | 25         | 2.9414          | 0.0000         
+-------------------------
+
+Training took: 292.12614274024963s | Train used 4999 epochs | Final Residual:0.008150897572550967 | Final H0 Error:7.437140996294271e-06 | Final H1 Error:0.00015090933268320232
+==================== LBFGS, Omega ====================
+Start time: 2025-08-15 12:32:58
+Initial loss: 0.007640831871768913
+Epoch 0 | time: 0.5115702152252197s | Loss: 0.007640831871768913
+Epoch 100 | time: 486.48357129096985s | Loss: 0.005824764419014844
+Early stopping (LBFGS, Omega): improvement < 0.0001 for 101 consecutive epochs
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 2171.8628       | 0.0000         
+## 1. compute loss                                                          | 500        | 28.8711         | 0.0000         
+## 2. compute grad                                                          | 500        | 37.7162         | 0.0000         
+-------------------------
+
+Training took: 1364.868970632553s | Train used 104 epochs | Final Residual:0.0058117263069379236 | Final H0 Error:7.4255785648658314e-06 | Final H1 Error:0.00015068147224008398
+****************************** THIS IS TEST ROUND 3 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-15 12:55:43
+Initial loss: 0.4687831882054503
+Epoch 0 | time: 0.18257498741149902s | Loss: 0.4687831882054503
+Epoch 1000 | time: 60.41205048561096s | Loss: 0.004597560435550539
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 25         | 23.6227         | 0.0000         
+## 2. compute grad                                                          | 25         | 34.5882         | 0.0000         
+## 3. param update                                                          | 25         | 1.8981          | 0.0000         
+-------------------------
+
+Training took: 119.00705909729004s | Train used 1835 epochs | Final Residual=0.0009934463192610534
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-15 12:57:42
+Initial loss: 0.0009934463192610534
+Epoch 0 | time: 0.4160017967224121s | Loss: 0.0009934463192610534
+Epoch 100 | time: 623.949339389801s | Loss: 0.0005191203361016554
+Epoch 200 | time: 1553.6844279766083s | Loss: 0.0005188018138270155
+Epoch 300 | time: 2499.652333498001s | Loss: 0.0005212051811372836
+Epoch 400 | time: 3378.4800713062286s | Loss: 0.0005212900240788193
+Epoch 500 | time: 4329.814918041229s | Loss: 0.0005175850728394251
+Epoch 600 | time: 5308.146058320999s | Loss: 0.0005179838011181411
+⚠️  训练单元 'LBFGS, Partial Omega' 超时（1.5小时），跳过此单元
+
+--- Profiler Analysis ---
+No events were recorded by the profiler.
+-------------------------
+
+Training took: 5751.421110630035s | Train used 650 epochs | Final Residual=0.0005196734519216281
+****************************** THIS IS TEST ROUND 4 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-15 14:33:34
+Initial loss: 0.3400325341783243
+Epoch 0 | time: 0.15134477615356445s | Loss: 0.3400325341783243
+Epoch 1000 | time: 62.42320466041565s | Loss: 0.0034960864932011087
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 11         | 28.7967         | 0.0000         
+## 2. compute grad                                                          | 10         | 43.0728         | 0.0000         
+## 3. param update                                                          | 10         | 2.7506          | 0.0000         
+-------------------------
+
+Training took: 110.74226117134094s | Train used 1585 epochs | Final Residual=0.0009759508515277262
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-15 14:35:26
+Initial loss: 0.0009759508515277262
+Epoch 0 | time: 0.4283432960510254s | Loss: 0.0009759508515277262
+Epoch 100 | time: 588.1317265033722s | Loss: 0.00031388971750418554
+Epoch 200 | time: 1407.3376405239105s | Loss: 0.0002636928347025179
+Epoch 300 | time: 2369.9962210655212s | Loss: 0.00026087149292321963
+Epoch 400 | time: 3473.481463432312s | Loss: 0.0002621603904978194
+Epoch 500 | time: 4632.67027926445s | Loss: 0.0002612663524072657
+⚠️  训练单元 'LBFGS, Partial Omega' 超时（1.5小时），跳过此单元
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param upgrade                                                         | 25         | 2311.1113       | 0.0000         
+## 1. compute loss                                                          | 500        | 28.5858         | 0.0000         
+## 2. compute grad                                                          | 500        | 41.9699         | 0.0000         
+-------------------------
+
+Training took: 7065.094989776611s | Train used 600 epochs | Final Residual=0.000262090346059112
+没有可用的CUDA设备
+pid: 20564
+****************************** THIS IS TEST ROUND 0 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-15 16:53:40
+Initial loss: 0.4530741407300444
+Epoch 0 | time: 0.04999852180480957s | Loss: 0.4530741407300444
+Epoch 1000 | time: 39.998005628585815s | Loss: 0.015176906094048124
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 17         | 10.0175         | 0.0000         
+## 2. compute_grad                                                          | 16         | 13.1020         | 0.0000         
+## 3. param_update                                                          | 16         | 0.8967          | 0.0000         
+-------------------------
+
+Training took: 66.27364420890808s | Train used 1591 epochs | Final Residual=0.0009945446489015041
+
+===== Profiler Summary | Round 0 | Unit 1 =====
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 17         | 10.0175         | 0.0000         
+## 2. compute_grad                                                          | 16         | 13.1020         | 0.0000         
+## 3. param_update                                                          | 16         | 0.8967          | 0.0000         
+-------------------------
+
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-15 16:54:48
+Initial loss: 0.0009945446489015041
+Epoch 0 | time: 0.32556772232055664s | Loss: 0.0009945446489015041
+Epoch 100 | time: 159.94747400283813s | Loss: 0.0005457208318786371
+Epoch 200 | time: 428.4835057258606s | Loss: 0.000545285469032791
+Epoch 300 | time: 707.8958241939545s | Loss: 0.0005454475463057542
+Epoch 400 | time: 994.110466003418s | Loss: 0.0005450450264799458
+Epoch 500 | time: 1311.0934822559357s | Loss: 0.0005446353208145722
+Epoch 600 | time: 1627.7870576381683s | Loss: 0.0005449018158001798
+Epoch 700 | time: 1933.496337890625s | Loss: 0.0005444750375724037
+Epoch 800 | time: 2257.67018699646s | Loss: 0.0005449057798942551
+Epoch 900 | time: 2564.2986629009247s | Loss: 0.0005442243666774943
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param_update                                                          | 25         | 940.7227        | 0.0000         
+## 1. compute_loss                                                          | 500        | 12.6747         | 0.0000         
+## 2. compute_grad                                                          | 500        | 16.3777         | 0.0000         
+-------------------------
+
+Training took: 3235.5784544944763s | Train used 999 epochs | Final Residual=0.0005443406576577969
+==================== Adam, Omega ====================
+Start time: 2025-08-15 17:48:44
+Initial loss: 0.05380640192643885
+Epoch 0 | time: 0.15600156784057617s | Loss: 0.05380640192643885
+Epoch 1000 | time: 53.5461106300354s | Loss: 0.023911324567624043
+Epoch 2000 | time: 106.0998752117157s | Loss: 0.014799002140310411
+Epoch 3000 | time: 158.7482624053955s | Loss: 0.011652277831211333
+Epoch 4000 | time: 211.19677233695984s | Loss: 0.010605248102203473
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 25         | 22.7910         | 0.0000         
+## 2. compute_grad                                                          | 25         | 31.1694         | 0.0000         
+## 3. param_update                                                          | 25         | 2.8789          | 0.0000         
+-------------------------
+
+Training took: 483.309091091156s | Train used 4999 epochs | Final Residual:0.009653085185777061 | Final H0 Error:9.80219633974141e-06 | Final H1 Error:0.00020433727564609996
+==================== LBFGS, Omega ====================
+Start time: 2025-08-15 17:56:47
+Initial loss: 0.009599913421891627
+Epoch 0 | time: 0.5940027236938477s | Loss: 0.009599913421891627
+Epoch 100 | time: 220.98740339279175s | Loss: 0.007523105384186876
+Early stopping (LBFGS, Omega): improvement < 0.0001 for 101 consecutive epochs
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param_update                                                          | 25         | 1116.7117       | 0.0000         
+## 1. compute_loss                                                          | 500        | 16.3001         | 0.0000         
+## 2. compute_grad                                                          | 500        | 19.8984         | 0.0000         
+-------------------------
+
+Training took: 573.8082408905029s | Train used 102 epochs | Final Residual:0.007516681234595418 | Final H0 Error:9.820527788917567e-06 | Final H1 Error:0.00020426883468997492
+****************************** THIS IS TEST ROUND 1 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-15 18:06:21
+Initial loss: 0.31945990958964526
+Epoch 0 | time: 0.12400102615356445s | Loss: 0.31945990958964526
+Epoch 1000 | time: 72.50593852996826s | Loss: 0.00117044268819468
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 7          | 21.3698         | 0.0000         
+## 2. compute_grad                                                          | 6          | 30.5617         | 0.0000         
+## 3. param_update                                                          | 6          | 2.3211          | 0.0000         
+-------------------------
+
+Training took: 77.79429626464844s | Train used 1081 epochs | Final Residual=0.0009991888694554653
+
+===== Profiler Summary | Round 1 | Unit 1 =====
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 7          | 21.3698         | 0.0000         
+## 2. compute_grad                                                          | 6          | 30.5617         | 0.0000         
+## 3. param_update                                                          | 6          | 2.3211          | 0.0000         
+-------------------------
+
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-15 18:07:39
+Initial loss: 0.0009991888694554653
+Epoch 0 | time: 0.3815195560455322s | Loss: 0.0009991888694554653
+Epoch 100 | time: 287.0324990749359s | Loss: 0.0003440513512422886
+Epoch 200 | time: 802.135656118393s | Loss: 0.0003128631849842377
+Epoch 300 | time: 1338.0409088134766s | Loss: 0.0003116445937711303
+Epoch 400 | time: 1850.3200364112854s | Loss: 0.00031082857017306607
+Epoch 500 | time: 2509.3636507987976s | Loss: 0.00031164568815852267
+Epoch 600 | time: 3146.6106431484222s | Loss: 0.000311641675385962
+Epoch 700 | time: 3777.950708389282s | Loss: 0.000311383289974198
+Epoch 800 | time: 4308.376281261444s | Loss: 0.00031137744827836907
+Epoch 900 | time: 4800.21222448349s | Loss: 0.0003109430301457912
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param_update                                                          | 25         | 1512.8727       | 0.0000         
+## 1. compute_loss                                                          | 500        | 19.1535         | 0.0000         
+## 2. compute_grad                                                          | 500        | 27.1145         | 0.0000         
+-------------------------
+
+Training took: 6020.909395694733s | Train used 999 epochs | Final Residual=0.0003118389696554683
+==================== Adam, Omega ====================
+Start time: 2025-08-15 19:48:00
+Initial loss: 0.02832712808449728
+Epoch 0 | time: 0.18703532218933105s | Loss: 0.02832712808449728
+Epoch 1000 | time: 72.50095415115356s | Loss: 0.012629857254862896
+Epoch 2000 | time: 127.70446944236755s | Loss: 0.007540226710149471
+Epoch 3000 | time: 183.29450130462646s | Loss: 0.006088275186932605
+Epoch 4000 | time: 237.99113965034485s | Loss: 0.006348714898626014
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 25         | 24.3892         | 0.0000         
+## 2. compute_grad                                                          | 25         | 32.1221         | 0.0000         
+## 3. param_update                                                          | 25         | 2.9479          | 0.0000         
+-------------------------
+
+Training took: 304.69700360298157s | Train used 4999 epochs | Final Residual:0.005155806883219574 | Final H0 Error:5.79013311383523e-06 | Final H1 Error:0.00010970491851602952
+==================== LBFGS, Omega ====================
+Start time: 2025-08-15 19:53:05
+Initial loss: 0.005123405720742424
+Epoch 0 | time: 0.5230026245117188s | Loss: 0.005123405720742424
+Epoch 100 | time: 363.96453762054443s | Loss: 0.0041342420659686565
+Early stopping (LBFGS, Omega): improvement < 0.0001 for 101 consecutive epochs
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)    | CUDA avg (ms)  
+----------------------------------------------------------------------------------------------------------------------------
+## 3. param_update                                                          | 25         | 1993.5447       | 0.0000         
+## 1. compute_loss                                                          | 500        | 25.4937         | 0.0000         
+## 2. compute_grad                                                          | 500        | 34.8976         | 0.0000         
+-------------------------
+
+Training took: 1150.0898125171661s | Train used 101 epochs | Final Residual:0.004133220512742938 | Final H0 Error:5.777460179152562e-06 | Final H1 Error:0.0001096777908705272
+****************************** THIS IS TEST ROUND 2 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-15 20:12:16
+Initial loss: 0.4501493567463352
+Epoch 0 | time: 0.3315892219543457s | Loss: 0.4501493567463352
+Epoch 1000 | time: 51.232741832733154s | Loss: 0.002676031145258367
+
+--- Profiler Analysis ---
+No events were recorded by the profiler.
+-------------------------
+
+Training took: 57.72022557258606s | Train used 1173 epochs | Final Residual=0.0009324867468220314
+
+===== Profiler Summary | Round 2 | Unit 1 =====
+
+--- Profiler Analysis ---
+No events were recorded by the profiler.
+-------------------------
+
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-15 20:13:14
+Initial loss: 0.0009324867468220314
+Epoch 0 | time: 0.46452927589416504s | Loss: 0.0009324867468220314
+Epoch 100 | time: 424.95893454551697s | Loss: 0.00048638441972017726
+Epoch 200 | time: 1078.7318935394287s | Loss: 0.0004849751838550474
+Epoch 300 | time: 1830.7772824764252s | Loss: 0.00048479488301633424
+Epoch 400 | time: 2558.234532594681s | Loss: 0.0004862875838446641
+Epoch 500 | time: 3300.5449845790863s | Loss: 0.0004859991242510855
+Epoch 600 | time: 4127.774364948273s | Loss: 0.00048505414693841343
+Epoch 700 | time: 4882.835203886032s | Loss: 0.00048380975243179447
+⚠️  训练单元 'LBFGS, Partial Omega' 超时（1.5小时），跳过此单元

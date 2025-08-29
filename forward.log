@@ -1,0 +1,93 @@
+
+******************** PID: 13656 ********************
+****************************** THIS IS TEST ROUND 0 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-16 17:04:48
+Initial loss: 0.31125902346275214
+Now start train entire model, Epoch: 0
+Epoch 0 | time: 0.13s | Loss: 3.112590e-01
+Loss 0.0029943718131741777 <= 0.003, starting fine-tuning
+Now start fine-tune layer 0, Epoch: 327
+Final threshold 0.001 reached at epoch 625
+Training took: 41.67657923698425s | Train used 624 epochs | Final Residual=0.0009976458286006817
+
+--- Profiler Analysis ---
+No events were recorded by the profiler.
+-------------------------
+
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-16 17:05:32
+Initial loss: 0.0009976458286006817
+Now start train entire model, Epoch: 0
+Epoch 0 | time: 0.40s | Loss: 9.976458e-04
+Loss 0.00029819717099215424 <= 0.0003, starting fine-tuning
+Now start fine-tune layer 0, Epoch: 76
+Epoch 100 | time: 280.26s | Loss: 2.954925e-04
+Now start fine-tune layer 1, Epoch: 122
+Now start fine-tune layer 2, Epoch: 146
+Now start fine-tune layer 3, Epoch: 198
+Epoch 200 | time: 602.47s | Loss: 8.127496e-03
+All layers completed at epoch 226, restarting from layer 0
+Now start fine-tune layer 0, Epoch: 226
+Now start fine-tune layer 1, Epoch: 262
+Epoch 300 | time: 975.61s | Loss: 3.332233e-01
+Epoch 400 | time: 1400.95s | Loss: 7.602857e-02
+Epoch 500 | time: 1816.23s | Loss: 4.349114e-02
+Epoch 600 | time: 2194.27s | Loss: 3.375229e-02
+Epoch 700 | time: 2597.03s | Loss: 2.927396e-02
+Epoch 800 | time: 3085.71s | Loss: 2.512620e-02
+Epoch 900 | time: 3501.71s | Loss: 2.248764e-02
+Epoch 1000 | time: 3872.81s | Loss: 2.017842e-02
+Epoch 1100 | time: 4230.25s | Loss: 1.798286e-02
+Epoch 1200 | time: 4586.51s | Loss: 1.612938e-02
+Epoch 1300 | time: 4952.21s | Loss: 1.464539e-02
+Epoch 1400 | time: 5373.26s | Loss: 1.335045e-02
+⚠️  训练单元 'LBFGS, Partial Omega' 超时（1.5小时），跳过此单元
+Training took: 5476.459762811661s | Train used 1420 epochs | Final Residual=0.013153959159205501
+
+--- Profiler Analysis ---
+No events were recorded by the profiler.
+-------------------------
+
+****************************** THIS IS TEST ROUND 1 ******************************
+cpu
+==================== Adam, Partial Omega ====================
+Start time: 2025-08-16 18:36:49
+Initial loss: 0.31945990958964526
+Now start train entire model, Epoch: 0
+Epoch 0 | time: 0.08s | Loss: 3.194599e-01
+Loss 0.002977107565280977 <= 0.003, starting fine-tuning
+Now start fine-tune layer 0, Epoch: 423
+Final threshold 0.001 reached at epoch 660
+Training took: 52.16795754432678s | Train used 659 epochs | Final Residual=0.0009986119138172451
+
+--- Profiler Analysis ---
+
+Performance of Custom Events:
+Event                                                                       | Count      | CPU avg (ms)   
+----------------------------------------------------------------------------------------------------------
+## 1. compute_loss                                                          | 20         | 11.5329        
+## 2. compute_grad                                                          | 20         | 13.9998        
+## 3. param_update                                                          | 20         | 1.0021         
+-------------------------
+
+==================== LBFGS, Partial Omega ====================
+Start time: 2025-08-16 18:37:42
+Initial loss: 0.0009986119138172451
+Now start train entire model, Epoch: 0
+Epoch 0 | time: 0.55s | Loss: 9.986119e-04
+Loss 0.00029840892628428897 <= 0.0003, starting fine-tuning
+Now start fine-tune layer 0, Epoch: 45
+Now start fine-tune layer 1, Epoch: 67
+Epoch 100 | time: 356.95s | Loss: 2.404261e-04
+Epoch 200 | time: 813.80s | Loss: 2.343006e-04
+Epoch 300 | time: 1259.00s | Loss: 2.326940e-04
+Epoch 400 | time: 1761.03s | Loss: 2.317968e-04
+Epoch 500 | time: 2290.33s | Loss: 2.311700e-04
+Epoch 600 | time: 2923.62s | Loss: 2.307684e-04
+Now start fine-tune layer 2, Epoch: 609
+Now start fine-tune layer 3, Epoch: 632
+All layers completed at epoch 655, restarting from layer 0
+Now start fine-tune layer 0, Epoch: 655
+Epoch 700 | time: 3657.25s | Loss: 2.389055e-04
